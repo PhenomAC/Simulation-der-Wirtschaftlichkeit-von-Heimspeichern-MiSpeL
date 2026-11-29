@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Lokale Daten, Simulationslogs und Ausgaben
+*.csv
+simulation_summary*.txt
+
+# Editor / Betriebssystem
+.vscode/
+.DS_Store
+Thumbs.db
