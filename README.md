@@ -74,7 +74,7 @@ Nach dem Optimierungslauf führt das Skript eine vollständige Ex-post-Auswertun
 - Python 3.10+
 - Empfohlene Bibliotheken (inkl. schnellem Open-Source-MILP-Solver **HiGHS**):
   ```bash
-  pip install pandas numpy cvxpy highspy matplotlib
+  pip install pandas numpy cvxpy matplotlib
   ```
   *(Optional: Für den exakten quadratischen MIQP-Modus `USE_MILP_PWL_DEADBAND = False` wird zusätzlich `SCIP` benötigt, z. B. via `pip install "cvxpy[SCIP]"`.)*
 
